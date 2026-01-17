@@ -17,6 +17,7 @@ Note this role requires root access; either run it in a playbook with a global `
       become: yes
 ```
 
+You will also need to initialize a vault
 
 Role Variables
 --------------
